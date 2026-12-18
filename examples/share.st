@@ -1,0 +1,5 @@
+(def replace_first (p x) (pair x (snd p)))
+(def main ()
+  (let old (pair 10 (pair 20 30))
+    (let new (replace_first old 99)
+      (pair old new))))
